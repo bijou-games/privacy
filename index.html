@@ -118,8 +118,10 @@ app only learns whether you own the purchase. The developer never receives your 
 
 <h2>Other features</h2>
 <ul>
-  <li><strong>Ratings:</strong> the app may ask you to rate it using Google Play's in-app review prompt, which
-    Google handles.</li>
+  <li><strong>Ratings:</strong> the app may ask you to rate it using Google Play's in-app review prompt. Your star
+    rating and any review you write go to Google Play, which handles them under its own policies and shows them on
+    the app's store page like any other review (if you're testing a pre-release version, they're sent privately to
+    the developer instead). The app itself never receives them, or even learns whether the prompt appeared.</li>
   <li><strong>Sharing stats:</strong> if you tap share, the app makes a picture of your cat's play stats and passes
     it to the app you pick. Nothing is shared unless you choose to.</li>
   <li><strong>Play reminders:</strong> reminders are scheduled on your device, without any notification server. On
@@ -134,6 +136,9 @@ app only learns whether you own the purchase. The developer never receives your 
 <ul>
   <li><strong>Internet and network state:</strong> to load ads and check purchases.</li>
   <li><strong>Advertising ID:</strong> used by the Google Mobile Ads SDK, as described above.</li>
+  <li><strong>Ad services:</strong> lets the Google Mobile Ads SDK use advertising features built into Android, where
+    your device has them, such as ad topics (interests Android estimates from the apps you use) and ad measurement.
+    You can turn these off in your device's settings (usually under Privacy &gt; Ads).</li>
   <li><strong>Vibration:</strong> for haptic feedback during play, which you can turn off.</li>
   <li><strong>Notifications:</strong> for optional play reminders.</li>
 </ul>
